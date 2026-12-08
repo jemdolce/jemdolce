@@ -2,7 +2,7 @@
 
 ## A little about me ✿
 
-I'm an information systems graduate working in healthcare IT as an endpoint services technician, with interests that extend into infrastructure, data analytics, health informatics and the art of making information useful.
+I'm an management information systems graduate working in healthcare IT as an endpoint services technician, with interests that extend into infrastructure, data analytics, health informatics and the art of making information useful.
 
 I like understanding how things work. Unfortunately, this often turns into understanding how <em>everything</em> works.
 
